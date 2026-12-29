@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yazılı QR</title>
+  <meta name="description" content="El yazısına benzeyen, telefonla okunan QR kod yap.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#dfe9f3">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Grandstander:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <h1 class="sr-only" data-i18n="title">Yazılı QR</h1>
+    <section class="stage">
+      <div class="lang" role="group" aria-label="Dil / Language">
+        <button type="button" data-lang="tr">TR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <figure class="card">
+        <div id="qr" role="img" data-i18n-aria="canvas"></div>
+      </figure>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <form class="panel" autocomplete="off" onsubmit="return false">
+      <label class="field">
+        <span class="label" data-i18n="payload">Okutunca açılacak bağlantı</span>
+        <input type="text" id="payload" inputmode="url" spellcheck="false" autocapitalize="off">
+        <span class="hint" data-i18n="payloadHint">Kısa bağlantı daha temiz sonuç verir.</span>
+      </label>
+      <label class="field">
+        <span class="label" data-i18n="text">QR'ın içindeki yazı</span>
+        <textarea id="text" rows="2" maxlength="60" spellcheck="false"></textarea>
+      </label>
+      <fieldset class="field">
+        <legend class="label" data-i18n="figure">Soldaki çizim</legend>
+        <div class="segmented" id="figures"></div>
+      </fieldset>
+      <fieldset class="field">
+        <legend class="label" data-i18n="ink">Mürekkep</legend>
+        <div class="inks" id="inks"></div>
+      </fieldset>
+      <label class="slider"><span class="label" data-i18n="pen">Kalem kalınlığı</span>
+        <input type="range" id="pen" min="26" max="36"></label>
+      <label class="slider"><span class="label" data-i18n="wobble">El titremesi</span>
+        <input type="range" id="wobble" min="0" max="30"></label>
+      <label class="toggle"><input type="checkbox" id="ornaments"><span data-i18n="ornaments">Boş yerlere küçük çizimler</span></label>
+      <div class="actions">
+        <button type="button" id="png" class="btn primary" data-i18n="png">PNG indir</button>
+        <button type="button" id="svg" class="btn" data-i18n="svg">SVG indir</button>
+        <button type="button" id="reroll" class="btn" data-i18n="reroll">Yeniden çiz</button>
+      </div>
+    </form>
+  </main>
+  <script src="vendor/jsQR.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
