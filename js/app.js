@@ -10,7 +10,7 @@ const T = {
     ok: 'Kod denendi, okunuyor.', bad: 'Kod okunamadı. Yeniden çiz ya da kalem kalınlığını değiştir.',
     eEmpty: 'Okutunca açılacak bağlantıyı yaz.', ePayload: 'Bağlantı çok uzun. Kısaltılmış bir bağlantı kullan.',
     eText: 'Yazı sığmadı. Daha kısa yaz ya da uzun kelimeyi böl.', skipped: 'Çizilemeyen karakterler atlandı:',
-    sample: 'Merhaba beni okut!', colors: ['Siyah', 'Mavi', 'Kırmızı', 'Yeşil', 'Mor'],
+    sample: 'Selam, beni okut!', colors: ['Siyah', 'Mavi', 'Kırmızı', 'Yeşil', 'Mor'],
   },
   en: {
     title: 'Handwritten QR', canvas: 'QR code made of handwriting', payload: 'Link to open when scanned',
