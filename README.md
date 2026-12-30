@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://tahsingokalp.github.io/yazili-qr/">Try it · Dene</a> ·
   <a href="#english">English</a> ·
   <a href="#türkçe">Türkçe</a>
 </p>
